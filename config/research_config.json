@@ -1,0 +1,55 @@
+{
+  "重点来源": [
+    "阿里妈妈技术",
+    "快手技术",
+    "小红书技术",
+    "我就算饿死也不做程序员",
+    "字节跳动技术团队",
+    "腾讯技术工程",
+    "美团技术团队"
+  ],
+  "一级主题": {
+    "ROAS预估": ["roas", "roi", "投资回报", "回报率", "价值预估", "gmv预估", "付费金额", "conversion value", "value prediction"],
+    "广告出价": ["出价", "bidding", "bid", "ocpx", "ocpc", "ocpm", "troas", "智能出价", "自动出价", "budget pacing"],
+    "延迟回传": ["延迟回传", "延迟转化", "delayed feedback", "delayed conversion", "回传延迟", "delay"],
+    "样本稀疏": ["稀疏", "长尾", "冷启动", "sparse", "cold start", "few-shot", "样本不足"],
+    "校准偏差": ["校准", "calibration", "偏差", "bias", "debiased", "isotonic", "platt"],
+    "IAA/IAP": ["iaa", "iap", "内购", "广告变现", "付费用户", "ltv", "plTV", "lifetime value"],
+    "多目标优化": ["多目标", "multi-objective", "gmv", "roi", "消耗", "预算", "pacing"],
+    "大模型/Agent": ["llm", "大模型", "agent", "智能体", "aigc"]
+  },
+  "方法关键词": [
+    "survival analysis",
+    "hazard",
+    "multi-task",
+    "多任务",
+    "reinforcement learning",
+    "强化学习",
+    "bandit",
+    "causal",
+    "因果",
+    "uplift",
+    "calibration",
+    "校准",
+    "distribution",
+    "分布建模",
+    "sequence",
+    "序列",
+    "transformer",
+    "贝叶斯",
+    "hierarchical"
+  ],
+  "业务指标": [
+    "roas",
+    "roi",
+    "gmv",
+    "消耗",
+    "预期花费",
+    "cvr",
+    "ctr",
+    "ltv",
+    "pctr",
+    "pcvr",
+    "pltv"
+  ]
+}

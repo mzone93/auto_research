@@ -1,0 +1,1 @@
+{"title":"文章或论文标题","source":"公众号或会议/博客来源","author":"作者","published_at":"2026-05-28","type":"article","url":"https://example.com/article","content":"把正文粘贴到这里。MVP 阶段建议优先提供正文，后续再接第三方公众号 API 或爬取服务。","metrics":{"reads":0,"likes":0}}
